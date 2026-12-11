@@ -1,0 +1,484 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+@import "shadcn/tailwind.css";
+
+@custom-variant dark (&:is(.dark *));
+
+/* =========================================
+   Ismail Theme (ismail-theme)
+   1. Brand primitives
+========================================= */
+
+:root {
+  --ismail-yellow: #facc14;
+  --ismail-black: #0d0d0d;
+  --ismail-cream: #faf4e6;
+  --ismail-blue: #2948e8;
+  --ismail-white: #ffffff;
+
+  --ismail-neutral-50: #faf8f5;
+  --ismail-neutral-100: #f4f1eb;
+  --ismail-neutral-200: #e8e8e8;
+  --ismail-neutral-300: #d4d4d4;
+  --ismail-neutral-500: #737373;
+  --ismail-neutral-600: #525252;
+  --ismail-neutral-700: #404040;
+  --ismail-neutral-900: #171717;
+
+  --ismail-success: #15803d;
+  --ismail-warning: #a16207;
+  --ismail-danger: #b42318;
+
+  --radius: 0.375rem;
+}
+
+/* =========================================
+   2. Typography & non-color theme scales
+========================================= */
+
+@theme {
+  --font-sans:
+    var(--font-cairo), "Segoe UI", "Tahoma", "Arial Unicode MS",
+    "Lucida Grande", sans-serif;
+  --font-sans-latin: var(--font-space-grotesk), system-ui, sans-serif;
+  --font-heading:
+    var(--font-space-grotesk), var(--font-cairo), "Segoe UI", "Tahoma",
+    sans-serif;
+  --font-serif: ui-serif, Georgia, Cambria, "Times New Roman", Times, serif;
+
+  /* Ismail brutalist elevation */
+  --shadow-brutal: 6px 4px 0 0 #000;
+  --shadow-brutal-sm: 3px 2px 0 0 #000;
+  --shadow-brutal-lg: 8px 6px 0 0 #000;
+  --shadow-yellow-sm: 4px 6px 0 0 var(--color-ismail-yellow);
+  --shadow-brutal-hover: 8px 6px 0 0 #000;
+
+  --text-hero: clamp(2.75rem, 5.5vw, 4rem);
+  --text-hero--line-height: 1.02;
+  --text-hero--letter-spacing: -0.035em;
+  --text-hero--font-weight: 800;
+
+  --text-h1: clamp(2.125rem, 4vw, 2.5rem);
+  --text-h1--line-height: 1.08;
+  --text-h1--letter-spacing: -0.03em;
+  --text-h1--font-weight: 800;
+
+  --text-h2: clamp(1.75rem, 3vw, 2rem);
+  --text-h2--line-height: 1.12;
+  --text-h2--letter-spacing: -0.025em;
+  --text-h2--font-weight: 800;
+
+  --text-h3: 1.5rem;
+  --text-h3--line-height: 1.2;
+  --text-h3--letter-spacing: -0.02em;
+  --text-h3--font-weight: 700;
+
+  --text-h4: 1.125rem;
+  --text-h4--line-height: 1.35;
+  --text-h4--letter-spacing: -0.01em;
+  --text-h4--font-weight: 700;
+
+  --text-caption: 0.75rem;
+  --text-caption--line-height: 1.4;
+  --text-caption--letter-spacing: 0.02em;
+}
+
+/* =========================================
+   3. shadcn semantic tokens — light
+========================================= */
+
+:root {
+  --background: var(--ismail-cream);
+  --foreground: var(--ismail-black);
+
+  --card: var(--ismail-white);
+  --card-foreground: var(--ismail-black);
+
+  --popover: var(--ismail-white);
+  --popover-foreground: var(--ismail-black);
+
+  --primary: var(--ismail-yellow);
+  --primary-foreground: var(--ismail-black);
+
+  --secondary: var(--ismail-neutral-100);
+  --secondary-foreground: var(--ismail-black);
+
+  --muted: var(--ismail-neutral-50);
+  --muted-foreground: var(--ismail-neutral-700);
+
+  --accent: var(--ismail-yellow);
+  --accent-foreground: var(--ismail-black);
+
+  --destructive: var(--ismail-danger);
+  --destructive-foreground: var(--ismail-white);
+
+  --border: var(--ismail-black);
+  --input: var(--ismail-neutral-300);
+  --ring: var(--ismail-yellow);
+
+  --chart-1: var(--ismail-yellow);
+  --chart-2: var(--ismail-blue);
+  --chart-3: var(--ismail-success);
+  --chart-4: var(--ismail-warning);
+  --chart-5: var(--ismail-neutral-500);
+
+  --sidebar: var(--ismail-white);
+  --sidebar-foreground: var(--ismail-black);
+  --sidebar-primary: var(--ismail-yellow);
+  --sidebar-primary-foreground: var(--ismail-black);
+  --sidebar-accent: var(--ismail-yellow);
+  --sidebar-accent-foreground: var(--ismail-black);
+  --sidebar-border: var(--ismail-black);
+  --sidebar-ring: var(--ismail-yellow);
+
+  /* Extended tokens used by the storefront */
+  --panel: var(--ismail-white);
+  --panel-foreground: var(--ismail-black);
+  --ink: var(--ismail-black);
+  --ink-foreground: var(--ismail-cream);
+  --brand: var(--ismail-yellow);
+  --brand-foreground: var(--ismail-black);
+  --sale: var(--ismail-black);
+  --success: var(--ismail-success);
+  --warning: var(--ismail-warning);
+  --surface: var(--ismail-neutral-50);
+  --link: var(--ismail-blue);
+}
+
+/* =========================================
+   4. shadcn semantic tokens — dark
+========================================= */
+
+.dark {
+  --background: #0d0d0d;
+  --foreground: #faf4e6;
+
+  --card: #171717;
+  --card-foreground: #faf4e6;
+
+  --popover: #171717;
+  --popover-foreground: #faf4e6;
+
+  --primary: #facc14;
+  --primary-foreground: #0d0d0d;
+
+  --secondary: #262626;
+  --secondary-foreground: #faf4e6;
+
+  --muted: #1f1f1f;
+  --muted-foreground: #d4d4d4;
+
+  --accent: #facc14;
+  --accent-foreground: #0d0d0d;
+
+  --destructive: #f87171;
+  --destructive-foreground: #0d0d0d;
+
+  --border: #404040;
+  --input: #525252;
+  --ring: #facc14;
+
+  --chart-1: #facc14;
+  --chart-2: #7c93ff;
+  --chart-3: #4ade80;
+  --chart-4: #fbbf24;
+  --chart-5: #d4d4d4;
+
+  --sidebar: #0d0d0d;
+  --sidebar-foreground: #faf4e6;
+  --sidebar-primary: #facc14;
+  --sidebar-primary-foreground: #0d0d0d;
+  --sidebar-accent: #262626;
+  --sidebar-accent-foreground: #facc14;
+  --sidebar-border: #404040;
+  --sidebar-ring: #facc14;
+
+  --panel: #171717;
+  --panel-foreground: #faf4e6;
+  --ink: #000000;
+  --ink-foreground: #faf4e6;
+  --brand: #facc14;
+  --brand-foreground: #0d0d0d;
+  --sale: #faf4e6;
+  --success: #4ade80;
+  --warning: #fbbf24;
+  --surface: #171717;
+  --link: #7c93ff;
+}
+
+/* =========================================
+   5. Map tokens to Tailwind utilities
+========================================= */
+
+@theme inline {
+  --color-ismail-yellow: var(--ismail-yellow);
+  --color-ismail-black: var(--ismail-black);
+  --color-ismail-cream: var(--ismail-cream);
+  --color-ismail-blue: var(--ismail-blue);
+  --color-ismail-white: var(--ismail-white);
+
+  --color-ismail-neutral-50: var(--ismail-neutral-50);
+  --color-ismail-neutral-100: var(--ismail-neutral-100);
+  --color-ismail-neutral-200: var(--ismail-neutral-200);
+  --color-ismail-neutral-300: var(--ismail-neutral-300);
+  --color-ismail-neutral-500: var(--ismail-neutral-500);
+  --color-ismail-neutral-700: var(--ismail-neutral-700);
+  --color-ismail-neutral-900: var(--ismail-neutral-900);
+
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+
+  --color-chart-1: var(--chart-1);
+  --color-chart-2: var(--chart-2);
+  --color-chart-3: var(--chart-3);
+  --color-chart-4: var(--chart-4);
+  --color-chart-5: var(--chart-5);
+
+  --color-sidebar: var(--sidebar);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar-primary: var(--sidebar-primary);
+  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+  --color-sidebar-accent: var(--sidebar-accent);
+  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+  --color-sidebar-border: var(--sidebar-border);
+  --color-sidebar-ring: var(--sidebar-ring);
+
+  --color-panel: var(--panel);
+  --color-panel-foreground: var(--panel-foreground);
+  --color-ink: var(--ink);
+  --color-ink-foreground: var(--ink-foreground);
+  --color-brand: var(--brand);
+  --color-brand-foreground: var(--brand-foreground);
+  --color-brand-yellow: var(--ismail-yellow);
+  --color-brand-yellow-foreground: var(--ismail-black);
+  --color-brand-blue: var(--ismail-blue);
+  --color-danger: var(--destructive);
+  --color-danger-foreground: var(--destructive-foreground);
+  --color-sale: var(--sale);
+  --color-success: var(--success);
+  --color-warning: var(--warning);
+  --color-surface: var(--surface);
+  --color-link: var(--link);
+
+  --radius-sm: 2px;
+  --radius-md: 3px;
+  --radius-lg: 4px;
+  --radius-xl: 6px;
+  --radius-2xl: 8px;
+  --radius-3xl: 10px;
+  --radius-4xl: 12px;
+}
+
+/* =========================================
+   6. Base styles
+========================================= */
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+
+  html {
+    @apply scroll-smooth;
+  }
+
+  body {
+    @apply bg-background text-foreground antialiased;
+    font-family: var(--font-sans);
+    font-feature-settings: "cv11", "ss01";
+    font-variation-settings: normal;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
+    font-family: var(--font-heading);
+    @apply tracking-tight;
+  }
+
+  h1 {
+    @apply text-h1 font-extrabold;
+  }
+
+  h2 {
+    @apply text-h2 font-extrabold;
+  }
+
+  h3 {
+    @apply text-h3 font-bold;
+  }
+
+  h4 {
+    @apply text-h4 font-bold;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    text-wrap: balance;
+  }
+
+  p {
+    text-wrap: pretty;
+  }
+
+  a:focus-visible {
+    outline: 2px solid var(--foreground);
+    outline-offset: 2px;
+  }
+
+  ::selection {
+    background-color: var(--ismail-yellow);
+    color: var(--ismail-black);
+  }
+}
+
+/* =========================================
+   7. Ismail Theme component utilities
+========================================= */
+
+@layer components {
+  .container-page {
+    @apply mx-auto w-full max-w-[1200px] px-4 sm:px-6 lg:px-8;
+  }
+
+  /* Soft edge fades for the category carousel. */
+  .carousel-edge-fade {
+    --carousel-edge: 1rem;
+    -webkit-mask-image: linear-gradient(
+      to right,
+      transparent 0,
+      #000 var(--carousel-edge),
+      #000 calc(100% - var(--carousel-edge)),
+      transparent 100%
+    );
+    mask-image: linear-gradient(
+      to right,
+      transparent 0,
+      #000 var(--carousel-edge),
+      #000 calc(100% - var(--carousel-edge)),
+      transparent 100%
+    );
+  }
+
+  @media (min-width: 640px) {
+    .carousel-edge-fade {
+      --carousel-edge: 1.5rem;
+    }
+  }
+
+  @media (min-width: 1024px) {
+    .carousel-edge-fade {
+      --carousel-edge: 2rem;
+    }
+  }
+
+  .section-y {
+    @apply py-16 sm:py-20;
+  }
+
+  .eyebrow {
+    @apply inline-flex items-center gap-2 text-[11px] font-bold uppercase tracking-[0.18em] text-foreground;
+  }
+
+  .eyebrow::before {
+    content: "";
+    @apply size-2 shrink-0 border border-foreground bg-primary;
+  }
+
+  .link-underline {
+    @apply underline decoration-primary decoration-2 underline-offset-4 transition-colors hover:decoration-foreground;
+  }
+
+  .ismail-grid {
+    background-image:
+      linear-gradient(
+        to right,
+        color-mix(in srgb, currentColor 12%, transparent) 1px,
+        transparent 1px
+      ),
+      linear-gradient(
+        to bottom,
+        color-mix(in srgb, currentColor 12%, transparent) 1px,
+        transparent 1px
+      );
+    background-size: 32px 32px;
+  }
+
+  .ismail-stripes {
+    background-image: repeating-linear-gradient(
+      45deg,
+      color-mix(in srgb, currentColor 12%, transparent) 0,
+      color-mix(in srgb, currentColor 12%, transparent) 1px,
+      transparent 1px,
+      transparent 10px
+    );
+  }
+}
+
+@layer utilities {
+  .no-scrollbar {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+
+  .no-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
+
+  .ismail-carousel-progress {
+    animation-name: ismail-carousel-progress;
+    animation-timing-function: linear;
+    animation-fill-mode: forwards;
+    transform-origin: left center;
+  }
+}
+
+@keyframes ismail-carousel-progress {
+  from {
+    transform: scaleX(0);
+  }
+  to {
+    transform: scaleX(1);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
