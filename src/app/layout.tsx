@@ -27,6 +27,7 @@ export async function generateMetadata(): Promise<Metadata> {
     description: settings.seoDescription,
     icons: {
       icon: settings.faviconUrl,
+      apple: "/apple-touch-icon.png",
     },
   };
 }

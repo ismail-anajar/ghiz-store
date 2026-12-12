@@ -29,7 +29,7 @@ export async function getSettings(): Promise<SiteSettings> {
     return {
       logoText: settings.logoText || 'ghizlaneStore',
       logoUrl: settings.logoUrl || '',
-      faviconUrl: settings.faviconUrl || '/favicon.ico',
+      faviconUrl: settings.faviconUrl || '/favicon.svg',
       siteTitle: settings.siteTitle || 'ghizlaneStore - Premium E-Commerce Storefront',
       seoDescription: settings.seoDescription || 'A secure, modern, and beautiful online shopping experience.',
       footerText: settings.footerText || `© ${new Date().getFullYear()} ghizlaneStore.com Inc. All rights reserved.`,
@@ -48,7 +48,7 @@ export async function getSettings(): Promise<SiteSettings> {
     return {
       logoText: 'ghizlaneStore',
       logoUrl: '',
-      faviconUrl: '/favicon.ico',
+      faviconUrl: '/favicon.svg',
       siteTitle: 'ghizlaneStore - Premium E-Commerce Storefront',
       seoDescription: 'A secure, modern, and beautiful online shopping experience.',
       footerText: `© ${new Date().getFullYear()} ghizlaneStore.com Inc. All rights reserved.`,

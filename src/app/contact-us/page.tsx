@@ -8,11 +8,14 @@ import ContactForm from "@/components/ContactForm";
 import { Button } from "@/components/ui/button";
 import { getSettings } from "@/lib/settings";
 
+export const dynamic = "force-dynamic";
+
 export default async function ContactUsPage() {
   const settings = await getSettings();
   const logoText = settings.logoText || "ghizlaneStore";
-  const mailAddress = settings.footerMailAddress || "";
-  const supportEmail = `support@${logoText.toLowerCase().replace(/[^a-z0-9]/g, "")}.com`;
+  const fallbackEmail = `support@${logoText.toLowerCase().replace(/[^a-z0-9]/g, "")}.com`;
+  const supportEmail = settings.footerMailAddress || fallbackEmail;
+  const officeAddress = settings.footerOfficeAddress || "";
 
   const channels = [
     {
@@ -89,7 +92,7 @@ export default async function ContactUsPage() {
 
           <ContactForm />
 
-          {mailAddress && (
+          {officeAddress && (
             <div className="rounded-lg border border-foreground bg-panel p-5">
               <div className="flex items-start gap-3">
                 <span className="flex size-10 shrink-0 items-center justify-center rounded-md border border-foreground bg-primary text-primary-foreground">
@@ -97,10 +100,10 @@ export default async function ContactUsPage() {
                 </span>
                 <div>
                   <p className="text-xs font-medium uppercase tracking-[0.12em] text-panel-foreground">
-                    Mail us
+                    Registered office
                   </p>
                   <p className="mt-1 whitespace-pre-line text-sm leading-relaxed text-panel-foreground">
-                    {mailAddress}
+                    {officeAddress}
                   </p>
                 </div>
               </div>

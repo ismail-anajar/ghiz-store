@@ -1,6 +1,7 @@
 import React from "react";
 import { Cookie, Database, Eye, Lock, Mail, ShieldCheck, type LucideIcon } from "lucide-react";
 import PolicyPage from "@/components/PolicyPage";
+import { getSettings } from "@/lib/settings";
 
 interface Section {
   icon: LucideIcon;
@@ -78,7 +79,12 @@ const sections: Section[] = [
   },
 ];
 
-export default function PrivacyPage() {
+export const dynamic = "force-dynamic";
+
+export default async function PrivacyPage() {
+  const settings = await getSettings();
+  const supportEmail = settings.footerMailAddress || "support@ghizlanestore.com";
+
   return (
     <PolicyPage
       eyebrow="Help & policies"
@@ -110,8 +116,8 @@ export default function PrivacyPage() {
 
       <p className="text-xs text-muted-foreground">
         Questions about this policy? Email{" "}
-        <a href="mailto:support@ghizlanestore.com" className="text-link hover:underline">
-          support@ghizlanestore.com
+        <a href={`mailto:${supportEmail}`} className="text-link hover:underline">
+          {supportEmail}
         </a>
         .
       </p>
