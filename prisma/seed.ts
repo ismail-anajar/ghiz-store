@@ -916,7 +916,7 @@ async function main() {
     { key: 'seoDescription', value: 'A secure, modern, and beautiful online shopping experience.' },
     { key: 'logoText', value: 'ismailStore' },
     { key: 'logoUrl', value: '' },
-    { key: 'faviconUrl', value: '/favicon.svg' },
+    { key: 'faviconUrl', value: '/favicon.png' },
     { key: 'footerText', value: '© 2026 ismailStore.com Inc. All rights reserved.' },
     { key: 'footerMailAddress', value: 'ismail.tsd@gmail.com' },
     { key: 'footerOfficeAddress', value: 'Brescia, Italy\nPhone: +39 371 308 1159' },

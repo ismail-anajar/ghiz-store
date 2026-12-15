@@ -29,7 +29,7 @@ export async function getSettings(): Promise<SiteSettings> {
     return {
       logoText: settings.logoText || 'ismailStore',
       logoUrl: settings.logoUrl || '',
-      faviconUrl: settings.faviconUrl || '/favicon.svg',
+      faviconUrl: settings.faviconUrl || '/favicon.png',
       siteTitle: settings.siteTitle || 'ismailStore - Premium E-Commerce Storefront',
       seoDescription: settings.seoDescription || 'A secure, modern, and beautiful online shopping experience.',
       footerText: settings.footerText || `© ${new Date().getFullYear()} ismailStore.com Inc. All rights reserved.`,
@@ -48,7 +48,7 @@ export async function getSettings(): Promise<SiteSettings> {
     return {
       logoText: 'ismailStore',
       logoUrl: '',
-      faviconUrl: '/favicon.svg',
+      faviconUrl: '/favicon.png',
       siteTitle: 'ismailStore - Premium E-Commerce Storefront',
       seoDescription: 'A secure, modern, and beautiful online shopping experience.',
       footerText: `© ${new Date().getFullYear()} ismailStore.com Inc. All rights reserved.`,

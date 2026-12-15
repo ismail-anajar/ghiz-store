@@ -276,7 +276,7 @@ export default function AdminSettingsPage() {
                       <Input
                         id="favicon-url"
                         className="font-mono"
-                        placeholder="/favicon.ico"
+                        placeholder="/favicon.png"
                         aria-invalid={!!errors.faviconUrl}
                         {...register("faviconUrl")}
                       />
