@@ -39,7 +39,7 @@ const legalLinks = [
 
 export default function Footer() {
   const [settings, setSettings] = useState<FooterSettings>({
-    logoText: "ghizlaneStore",
+    logoText: "ismailStore",
     footerText: "",
     footerMailAddress: "",
     footerOfficeAddress: "",
@@ -57,7 +57,7 @@ export default function Footer() {
       .then((data) => {
         if (data?.settings) {
           setSettings({
-            logoText: data.settings.logoText || "ghizlaneStore",
+            logoText: data.settings.logoText || "ismailStore",
             footerText: data.settings.footerText || "",
             footerMailAddress: data.settings.footerMailAddress || "",
             footerOfficeAddress: data.settings.footerOfficeAddress || "",

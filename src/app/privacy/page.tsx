@@ -83,7 +83,7 @@ export const dynamic = "force-dynamic";
 
 export default async function PrivacyPage() {
   const settings = await getSettings();
-  const supportEmail = settings.footerMailAddress || "support@ghizlanestore.com";
+  const supportEmail = settings.footerMailAddress || "support@ismailstore.com";
 
   return (
     <PolicyPage

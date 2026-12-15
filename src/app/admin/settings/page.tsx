@@ -88,11 +88,11 @@ export default function AdminSettingsPage() {
           : "both";
 
         reset({
-          logoText: settings.logoText || "ghizlaneStore",
+          logoText: settings.logoText || "ismailStore",
           logoUrl: settings.logoUrl || "",
           faviconUrl: settings.faviconUrl || "",
           logoDisplayType: displayType,
-          siteTitle: settings.siteTitle || "ghizlaneStore",
+          siteTitle: settings.siteTitle || "ismailStore",
           seoDescription:
             settings.seoDescription || "A modern storefront for thoughtful shopping.",
           currencyCode: settings.currencyCode || "USD",
@@ -214,7 +214,7 @@ export default function AdminSettingsPage() {
                     <FieldLabel htmlFor="logo-text">Store name *</FieldLabel>
                     <Input
                       id="logo-text"
-                      placeholder="ghizlaneStore"
+                      placeholder="ismailStore"
                       aria-invalid={!!errors.logoText}
                       {...register("logoText")}
                     />
@@ -321,7 +321,7 @@ export default function AdminSettingsPage() {
                   <FieldLabel htmlFor="site-title">Page title *</FieldLabel>
                   <Input
                     id="site-title"
-                    placeholder="ghizlaneStore - Everyday essentials"
+                    placeholder="ismailStore - Everyday essentials"
                     aria-invalid={!!errors.siteTitle}
                     {...register("siteTitle")}
                   />

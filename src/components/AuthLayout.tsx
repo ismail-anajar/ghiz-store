@@ -9,7 +9,7 @@ interface AuthLayoutProps {
 }
 
 export default function AuthLayout({ children }: AuthLayoutProps) {
-  const [logoText, setLogoText] = useState("ghizlaneStore");
+  const [logoText, setLogoText] = useState("ismailStore");
   const [logoUrl, setLogoUrl] = useState("");
 
   useEffect(() => {
@@ -17,7 +17,7 @@ export default function AuthLayout({ children }: AuthLayoutProps) {
       .then((res) => res.json())
       .then((data) => {
         if (data?.settings) {
-          setLogoText(data.settings.logoText || "ghizlaneStore");
+          setLogoText(data.settings.logoText || "ismailStore");
           setLogoUrl(data.settings.logoUrl || "");
         }
       })

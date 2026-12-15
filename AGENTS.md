@@ -1,4 +1,4 @@
-# ghizlaneStore — Agent Quickstart
+# ismailStore — Agent Quickstart
 
 > This project is a full-stack e-commerce storefront and admin dashboard built with Next.js 16 (App Router), React 19, TypeScript 5, and Tailwind CSS 4.
 

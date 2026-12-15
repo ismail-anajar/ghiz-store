@@ -40,7 +40,7 @@ const values = [
 
 export default async function AboutUsPage() {
   const settings = await getSettings();
-  const brand = settings.logoText || "ghizlaneStore";
+  const brand = settings.logoText || "ismailStore";
 
   return (
     <div className="flex min-h-screen flex-col">

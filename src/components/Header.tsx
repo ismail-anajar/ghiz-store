@@ -82,7 +82,7 @@ function HeaderContent() {
   const [cartCount, setCartCount] = useState(0);
   const [categories, setCategories] = useState<Category[]>([]);
   const [settings, setSettings] = useState({
-    logoText: "ghizlaneStore",
+    logoText: "ismailStore",
     logoUrl: "",
     logoDisplayType: "both",
   });
@@ -97,7 +97,7 @@ function HeaderContent() {
       .then((data) => {
         if (data?.settings) {
           setSettings({
-            logoText: data.settings.logoText || "ghizlaneStore",
+            logoText: data.settings.logoText || "ismailStore",
             logoUrl: data.settings.logoUrl || "",
             logoDisplayType: data.settings.logoDisplayType || "both",
           });

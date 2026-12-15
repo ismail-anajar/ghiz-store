@@ -12,7 +12,7 @@ export const dynamic = "force-dynamic";
 
 export default async function ContactUsPage() {
   const settings = await getSettings();
-  const logoText = settings.logoText || "ghizlaneStore";
+  const logoText = settings.logoText || "ismailStore";
   const fallbackEmail = `support@${logoText.toLowerCase().replace(/[^a-z0-9]/g, "")}.com`;
   const supportEmail = settings.footerMailAddress || fallbackEmail;
   const officeAddress = settings.footerOfficeAddress || "";

@@ -912,13 +912,13 @@ async function main() {
   // Seed Default Site Settings ONLY if they do not exist
   console.log('Seeding Default Site Settings...');
   const settingsData = [
-    { key: 'siteTitle', value: 'ghizlaneStore - Premium E-Commerce Storefront' },
+    { key: 'siteTitle', value: 'ismailStore - Premium E-Commerce Storefront' },
     { key: 'seoDescription', value: 'A secure, modern, and beautiful online shopping experience.' },
-    { key: 'logoText', value: 'ghizlaneStore' },
+    { key: 'logoText', value: 'ismailStore' },
     { key: 'logoUrl', value: '' },
     { key: 'faviconUrl', value: '/favicon.svg' },
-    { key: 'footerText', value: '© 2026 ghizlaneStore.com Inc. All rights reserved.' },
-    { key: 'footerMailAddress', value: 'ghizlane.tsd@gmail.com' },
+    { key: 'footerText', value: '© 2026 ismailStore.com Inc. All rights reserved.' },
+    { key: 'footerMailAddress', value: 'ismail.tsd@gmail.com' },
     { key: 'footerOfficeAddress', value: 'Brescia, Italy\nPhone: +39 371 308 1159' },
     { key: 'socialFacebook', value: 'https://facebook.com' },
     { key: 'socialTwitter', value: 'https://twitter.com' },

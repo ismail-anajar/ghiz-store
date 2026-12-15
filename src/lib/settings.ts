@@ -27,12 +27,12 @@ export async function getSettings(): Promise<SiteSettings> {
     });
 
     return {
-      logoText: settings.logoText || 'ghizlaneStore',
+      logoText: settings.logoText || 'ismailStore',
       logoUrl: settings.logoUrl || '',
       faviconUrl: settings.faviconUrl || '/favicon.svg',
-      siteTitle: settings.siteTitle || 'ghizlaneStore - Premium E-Commerce Storefront',
+      siteTitle: settings.siteTitle || 'ismailStore - Premium E-Commerce Storefront',
       seoDescription: settings.seoDescription || 'A secure, modern, and beautiful online shopping experience.',
-      footerText: settings.footerText || `© ${new Date().getFullYear()} ghizlaneStore.com Inc. All rights reserved.`,
+      footerText: settings.footerText || `© ${new Date().getFullYear()} ismailStore.com Inc. All rights reserved.`,
       footerMailAddress: settings.footerMailAddress || '',
       footerOfficeAddress: settings.footerOfficeAddress || '',
       socialFacebook: settings.socialFacebook || '',
@@ -46,12 +46,12 @@ export async function getSettings(): Promise<SiteSettings> {
   } catch (err) {
     console.error('Error fetching settings from database:', err);
     return {
-      logoText: 'ghizlaneStore',
+      logoText: 'ismailStore',
       logoUrl: '',
       faviconUrl: '/favicon.svg',
-      siteTitle: 'ghizlaneStore - Premium E-Commerce Storefront',
+      siteTitle: 'ismailStore - Premium E-Commerce Storefront',
       seoDescription: 'A secure, modern, and beautiful online shopping experience.',
-      footerText: `© ${new Date().getFullYear()} ghizlaneStore.com Inc. All rights reserved.`,
+      footerText: `© ${new Date().getFullYear()} ismailStore.com Inc. All rights reserved.`,
       footerMailAddress: '',
       footerOfficeAddress: '',
       socialFacebook: '',
